@@ -1,0 +1,5 @@
+requests>=3.17.3
+jupyter>=2.4.5
+pytest>=1.2.8
+matplotlib>=1.11.1
+scikit-learn>=2.9.3
